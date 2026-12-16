@@ -1,0 +1,32 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Tests
+        run: pytest -q
+      - name: Recipe validation (gate)
+        run: |
+          python -m mesbatch recipe production
+          python -m mesbatch recipe cleaning
+      - name: Validation matrix, register and batch reviews
+        run: |
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          python -m mesbatch csv      | tee -a "$GITHUB_STEP_SUMMARY" || true
+          python -m mesbatch register | tee -a "$GITHUB_STEP_SUMMARY"
+          for b in B2026-310 B2026-311 B2026-312; do
+            python -m mesbatch review "$b" | tee -a "$GITHUB_STEP_SUMMARY" || true
+          done
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+      - name: Generate GMP documents
+        run: python -m mesbatch docs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gmp-documents
+          path: build/*.html

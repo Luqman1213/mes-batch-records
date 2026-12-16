@@ -1,0 +1,19 @@
+id,kind,title,parent,risk,result,executed_by,executed_on
+URS-01,URS,The system shall execute the production recipe phase by phase,,high,,,
+URS-02,URS,The system shall enforce critical process parameter limits,,high,,,
+URS-03,URS,The system shall require electronic signatures on defined phases,,high,,,
+URS-04,URS,The system shall maintain an audit trail of all record changes,,high,,,
+URS-05,URS,The system shall support cleaning recipes with release by conductivity,,medium,,,
+URS-06,URS,The system shall export batch data to the historian,,low,,,
+FS-01,FS,Phase sequencing and state model,URS-01,,,,
+FS-02,FS,Parameter limit checking and hold on excursion,URS-02,,,,
+FS-03,FS,Electronic signature prompt and four-eyes verification,URS-03,,,,
+FS-04,FS,Audit trail capture with reason for change,URS-04,,,,
+FS-05,FS,CIP recipe execution and final rinse release,URS-05,,,,
+TC-01,TC,Execute all phases in order,FS-01,,pass,s.bittel,2026-11-18
+TC-02,TC,Abort and resume a phase,FS-01,,pass,s.bittel,2026-11-18
+TC-03,TC,Drive temperature above the high limit,FS-02,,pass,s.bittel,2026-11-19
+TC-04,TC,Drive pressure below the low limit,FS-02,,fail,s.bittel,2026-11-19
+TC-05,TC,Sign a phase as operator,FS-03,,pass,k.ruppen,2026-11-20
+TC-06,TC,Verify with the same user id,FS-03,,not executed,,
+TC-99,TC,Legacy report printout,,,pass,k.ruppen,2026-11-20

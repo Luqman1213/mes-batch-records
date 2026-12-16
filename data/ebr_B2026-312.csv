@@ -1,0 +1,22 @@
+record,batch_id,recipe_id,recipe_version,product,unit,phase_id,started,completed,status,operator,name,value,unit_eng,recorded,source,user,role,meaning,signed
+HEADER,B2026-312,RCP-API-4500,5.1,API-Z4,BR2001,,,,,,,,,,,,,,
+PHASE,,,,,,PH-010,2026-11-24 06:00:00,2026-11-24 06:30:00,complete,a.imboden,,,,,,,,,
+ENTRY,,,,,,PH-010,,,,,charge_mass,1402.4,kg,2026-11-24 06:29:00,dcs,dcs,,,
+ENTRY,,,,,,PH-010,,,,,dose_rate,61.0,kg/h,2026-11-24 06:29:00,dcs,dcs,,,
+SIGN,,,,,,PH-010,,,,,,,,,,a.imboden,operator,performed,2026-11-24 06:33:00
+PHASE,,,,,,PH-020,2026-11-24 06:32:00,2026-11-24 07:17:00,complete,a.imboden,,,,,,,,,
+ENTRY,,,,,,PH-020,,,,,temperature,85.2,degC,2026-11-24 07:16:00,dcs,dcs,,,
+PHASE,,,,,,PH-030,2026-11-24 07:19:00,2026-11-24 10:54:00,complete,a.imboden,,,,,,,,,
+ENTRY,,,,,,PH-030,,,,,temperature,85.1,degC,2026-11-24 10:53:00,dcs,dcs,,,
+ENTRY,,,,,,PH-030,,,,,pressure,1.21,barg,2026-11-24 10:53:00,dcs,dcs,,,
+ENTRY,,,,,,PH-030,,,,,ph,7.01,pH,2026-11-24 10:53:00,dcs,dcs,,,
+SIGN,,,,,,PH-030,,,,,,,,,,a.imboden,operator,performed,2026-11-24 10:57:00
+SIGN,,,,,,PH-030,,,,,,,,,,a.imboden,supervisor,verified,2026-11-24 11:03:00
+PHASE,,,,,,PH-040,2026-11-24 10:56:00,2026-11-24 12:06:00,complete,a.imboden,,,,,,,,,
+ENTRY,,,,,,PH-040,,,,,agitation,121.0,rpm,2026-11-24 12:05:00,dcs,dcs,,,
+PHASE,,,,,,PH-050,2026-11-24 12:08:00,2026-11-24 13:06:00,complete,,,,,,,,,,
+ENTRY,,,,,,PH-050,,,,,temperature,19.6,degC,2026-11-24 13:05:00,dcs,dcs,,,
+PHASE,,,,,,PH-060,2026-11-24 13:08:00,2026-11-24 13:50:00,complete,a.imboden,,,,,,,,,
+ENTRY,,,,,,PH-060,,,,,transfer_mass,1348.0,kg,2026-11-24 15:25:00,operator,,,,
+SIGN,,,,,,PH-060,,,,,,,,,,a.imboden,operator,performed,2026-11-24 13:53:00
+SIGN,,,,,,PH-060,,,,,,,,,,r.zengaffinen,supervisor,verified,2026-11-24 13:59:00

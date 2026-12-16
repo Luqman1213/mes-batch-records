@@ -1,0 +1,11 @@
+record,recipe_id,name,version,recipe_type,product,unit,order,phase_id,phase_class,operation,dur_min_low,dur_min_high,signature,module,setpoint,low,high,unit_eng,critical
+HEADER,CIP-BR2001,BR2001 clean-in-place,2.3,cleaning,,BR2001,,,,,,,,,,,,,
+PHASE,,,,,,BR2001,1,CIP-010,PRE_RINSE,Cleaning,10,20,none,,,,,,
+PHASE,,,,,,BR2001,2,CIP-020,CIP_WASH,Cleaning,25,45,operator,,,,,,
+PHASE,,,,,,BR2001,3,CIP-030,FINAL_RINSE,Cleaning,15,30,operator+supervisor,,,,,,
+PHASE,,,,,,BR2001,4,CIP-040,DRAIN,Cleaning,5,15,none,,,,,,
+PARAM,,rinse_temperature,,,,,,CIP-010,,,,,,BR2001_TIC101,45,40,55,degC,y
+PARAM,,wash_temperature,,,,,,CIP-020,,,,,,BR2001_TIC101,75,70,80,degC,y
+PARAM,,caustic_conc,,,,,,CIP-020,,,,,,BR2001_CIC110,1.5,1.2,1.8,%,y
+PARAM,,conductivity,,,,,,CIP-030,,,,,,BR2001_CIC110,5.0,0.0,10.0,uS/cm,y
+PARAM,,residual_volume,,,,,,CIP-040,,,,,,BR2001_WEIGHT,0.0,0.0,5.0,kg,y

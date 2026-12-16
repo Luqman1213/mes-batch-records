@@ -1,0 +1,17 @@
+record,recipe_id,name,version,recipe_type,product,unit,order,phase_id,phase_class,operation,dur_min_low,dur_min_high,signature,module,setpoint,low,high,unit_eng,critical
+HEADER,RCP-API-4500,API-Z4 reaction step 3,5.1,production,API-Z4,BR2001,,,,,,,,,,,,,
+PHASE,,,,,,BR2001,1,PH-010,DOSE,Charge,20,40,operator,,,,,,
+PHASE,,,,,,BR2001,2,PH-020,HEAT,Charge,30,60,none,,,,,,
+PHASE,,,,,,BR2001,3,PH-030,HOLD,Reaction,180,260,operator+supervisor,,,,,,
+PHASE,,,,,,BR2001,4,PH-040,AGITATE,Reaction,45,90,none,,,,,,
+PHASE,,,,,,BR2001,5,PH-050,COOL,Workup,40,80,none,,,,,,
+PHASE,,,,,,BR2001,6,PH-060,TRANSFER,Workup,30,60,operator+supervisor,,,,,,
+PARAM,,charge_mass,,,,,,PH-010,,,,,,BR2001_WEIGHT,1400,1330,1470,kg,y
+PARAM,,dose_rate,,,,,,PH-010,,,,,,BR2001_FIC105,60,40,80,kg/h,n
+PARAM,,temperature,,,,,,PH-020,,,,,,BR2001_TIC101,85,82,88,degC,y
+PARAM,,temperature,,,,,,PH-030,,,,,,BR2001_TIC101,85,83,87,degC,y
+PARAM,,pressure,,,,,,PH-030,,,,,,BR2001_PIC106,1.2,1.0,1.6,barg,y
+PARAM,,ph,,,,,,PH-030,,,,,,BR2001_AIC102,7.0,6.8,7.2,pH,y
+PARAM,,agitation,,,,,,PH-040,,,,,,BR2001_SIC104,120,100,150,rpm,y
+PARAM,,temperature,,,,,,PH-050,,,,,,BR2001_TIC101,20,15,25,degC,y
+PARAM,,transfer_mass,,,,,,PH-060,,,,,,BR2001_WEIGHT,1350,1250,1450,kg,y

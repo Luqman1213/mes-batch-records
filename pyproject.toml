@@ -1,0 +1,9 @@
+[project]
+name = "mesbatch"
+version = "0.1.0"
+description = "MES/DCS batch-record toolkit: S88 recipes, electronic batch records, ALCOA+ data integrity, CSV traceability, GMP documentation"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

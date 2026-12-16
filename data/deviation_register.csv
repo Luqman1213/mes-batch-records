@@ -1,0 +1,8 @@
+id,kind,title,opened,due,state,owner,severity,linked_batch,linked_system
+DEV-2026-114,deviation,Temperature excursion during reaction hold,2026-11-20,2026-12-20,investigation,r.zengaffinen,critical,B2026-311,DeltaV
+DEV-2026-118,deviation,Batch record entry made after the phase ended,2026-11-25,2026-12-25,open,m.schnyder,major,B2026-312,MES
+DEV-2026-121,deviation,Label printer offline during transfer,2026-10-02,2026-11-01,open,a.imboden,minor,,MES
+CAPA-2026-042,capa,Add interlock on jacket temperature controller,2026-11-22,2027-02-20,implementation,s.bittel,critical,B2026-311,DeltaV
+CC-2026-077,change-control,"Recipe RCP-API-4500 v5.1 to v5.2, tighten hold limits",2026-11-28,2027-01-27,open,s.bittel,major,,DeltaV
+CC-2026-061,change-control,MES server patch level update,2026-09-15,2026-11-14,effectiveness-check,k.ruppen,minor,,MES
+DEV-2026-099,deviation,Operator trained on superseded SOP revision,2026-08-11,2026-09-10,closed,k.ruppen,major,,MES
